@@ -11,3 +11,6 @@
 # 同步日志与本地状态
 sync.log
 .sync-state.json
+
+# WorkBuddy 本地会话数据（不上传）
+.workbuddy/
