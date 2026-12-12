@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Office / Excel 临时文件
+~$*
+*.tmp
+
+# 同步日志与本地状态
+sync.log
+.sync-state.json
